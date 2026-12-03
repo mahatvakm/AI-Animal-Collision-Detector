@@ -1,0 +1,2 @@
+Timestamp,Camera_Pole,Video_Source,Event_Type,Detected_Animal,Confidence,In_Road_Zone
+2026-12-03 19:17:46,CAM-05,Live Webcam (Cam 0),NEAR-MISS (ZONE CROSSING),Cow / Gaur,38%,YES
